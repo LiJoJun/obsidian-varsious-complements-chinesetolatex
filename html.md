@@ -16,3 +16,4 @@
 图片::![[#]]
 嵌入::![[#]]
 颜色::<span style="color:red">#</span>
+代码::<kbd>#</kbd>
